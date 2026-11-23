@@ -3,7 +3,6 @@
 ## 工作一：用 WorkBuddy 复刻官方网页并上线为个人应用
 
 - 日期：2026-11-19
-- 记录人：李婕菡
 - 参考材料：https://applink.feishu.cn/client/message/link/open?token=Amr%2Bh3ohAIz1av6N8z4AzPY%3D
 - 工作成果：https://a0d8cbf05824feedb.app.workbuddy.host/?sharecode=OHGNKPSGWM
 
@@ -20,7 +19,6 @@
 ## 工作二：在玩法不变的情况下将滁州夜市串串摊改造成咖啡店
 
 - 日期：2026-11-20
-- 记录人：李婕菡
 - 参考材料：https://applink.feishu.cn/client/message/link/open?token=Amr%2Bh3ohAIz1av99eXyADAM%3D
 - 工作成果：https://ac327c17616cb40c.app.workbuddy.host/?sharecode=OHGNKPSGWM
 
@@ -37,7 +35,6 @@
 ## 工作三：打工人游戏设计
 
 - 日期：2026-11-20
-- 记录人：李婕菡
 - 参考材料：https://lite.class.quanttide.com/lessons/lesson-3-worker
 - 工作成果：https://a1ce713bcef763322.app.workbuddy.host/?sharecode=TKOYFB4NKT
 
@@ -55,7 +52,6 @@
 ## 工作四：游戏宣传册制作与人群体验
 
 - 日期：2026-11-20 至 2026-11-21
-- 记录人：李婕菡
 - 参考材料：https://lite.class.quanttide.com/lessons/lesson-4-publish
 - 工作成果：
   - 宣传册：https://a1ce713bcef763322.app.workbuddy.host/promo.html?sharecode=TKOYFB4NKT
@@ -78,6 +74,5 @@
 ## 工作五：做一个真实的门店经营看板
 
 - 日期：2026-11-21
-- 记录人：李婕菡
 - 参考材料：https://lite.class.quanttide.com/lessons/lesson-5-store-dashboard
 - 工作成果：https://ac327c17616cb40c.app.workbuddy.host/?sharecode=OHGNKPSGWM
