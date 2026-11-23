@@ -3,7 +3,7 @@
 ## 工作一：用 WorkBuddy 复刻官方网页并上线为个人应用
 
 - 日期：2026-11-19
-- 参考材料：https://applink.feishu.cn/client/message/link/open?token=Amr%2Bh3ohAIz1av6N8z4AzPY%3D
+- 参考材料：https://lite.class.quanttide.com/lessons/hello-world
 - 工作成果：https://a0d8cbf05824feedb.app.workbuddy.host/?sharecode=OHGNKPSGWM
 
 ### 实践过程
@@ -21,7 +21,7 @@
 ## 工作二：在玩法不变的情况下将滁州夜市串串摊改造成咖啡店
 
 - 日期：2026-11-20
-- 参考材料：https://applink.feishu.cn/client/message/link/open?token=Amr%2Bh3ohAIz1av99eXyADAM%3D
+- 参考材料：https://lite.class.quanttide.com/lessons/lesson-2-coffee-shop
 - 工作成果：https://ac327c17616cb40c.app.workbuddy.host/?sharecode=OHGNKPSGWM
 
 ### 实践过程
